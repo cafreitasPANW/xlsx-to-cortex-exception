@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.xlsx
+review*.json
+migration*.jsonl
+migration*.json
+.env.*
+!.env.example
